@@ -1,0 +1,10 @@
+{
+  "name": "GoalStack",
+  "short_name": "GoalStack",
+  "description": "Your personal daily habit tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f7f4",
+  "theme_color": "#f8f7f4",
+  "icons": [{ "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
